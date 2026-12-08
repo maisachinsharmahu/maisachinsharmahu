@@ -14,6 +14,7 @@ Right now I'm freelancing full-stack for a business conglomerate doing
 of my own products I work on whenever I get the time.
 
 - Currently building **Loopin**, **Legease**, and **Aashwasan** on the side
+- Also building [Invitesaathi](https://invitesaathi.com), wedding invitation websites for Indian families: one personal link for every family, showing only the functions it is invited to, with RSVP for each function
 - Always up for talking Flutter, React, or Next.js, message me, I reply
 - Portfolio and everything I've built: [sachinsharma.dev](https://sachinsharma.dev)
 - I write a buyer's guide to hiring developers in India at [bestdev.in](https://bestdev.in), and take client work through [sachinsharma.work](https://sachinsharma.work)
@@ -40,6 +41,7 @@ of my own products I work on whenever I get the time.
 
 | Project | What it is |
 | :--- | :--- |
+| [Invitesaathi designs](https://invitesaathi.com/designs) | Wedding invitation websites for Indian families, with a personal link for every family and RSVP for each function |
 | [DevDex](https://github.com/maisachinsharmahu/DevDex) | Finds every project you've ever started and opens it in the right IDE — native macOS and Windows |
 | [Loopin](https://github.com/maisachinsharmahu/Loopin-Showcase) | A privacy-first habit tracker with an RPG twist |
 | [Legease](https://github.com/maisachinsharmahu/legease-showcase) | AI-powered contract analysis, plain-English explanations |
