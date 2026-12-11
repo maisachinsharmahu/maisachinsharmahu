@@ -57,18 +57,6 @@ of my own products I work on whenever I get the time.
 More of these, and the story behind each one, are on
 [sachinsharma.dev](https://sachinsharma.dev).
 
-### 7th semester lab work
-
-Every experiment with the theory, the code, its real output and viva questions.
-
-| Lab | Course code |
-| :--- | :--- |
-| [Reinforcement Learning and Deep Learning](https://github.com/maisachinsharmahu/rldl) | ML-409P |
-| [Pattern Recognition and Computer Vision](https://github.com/maisachinsharmahu/prcv) | ML-411P |
-| [Machine Learning](https://github.com/maisachinsharmahu/ml) | CIE-421P |
-| [Data Warehousing and Data Mining](https://github.com/maisachinsharmahu/dwdm) | CIE-425P |
-| [Data Science](https://github.com/maisachinsharmahu/ds) | CIE-405P |
-
 ---
 
 <div align="center">
