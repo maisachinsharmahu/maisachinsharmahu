@@ -41,16 +41,33 @@ of my own products I work on whenever I get the time.
 
 | Project | What it is |
 | :--- | :--- |
-| [Invitesaathi designs](https://invitesaathi.com/designs) | Wedding invitation websites for Indian families, with a personal link for every family and RSVP for each function |
+| [Invitesaathi](https://github.com/maisachinsharmahu/invitesaathi-showcase) | Wedding invitation websites for Indian families, with a personal link for every family, RSVP for each function and a connector for Claude and ChatGPT. Live at [invitesaathi.com](https://invitesaathi.com) |
+| [pracfile](https://github.com/maisachinsharmahu/pracfile-showcase) | Makes 7th semester lab files: pick a lab, type your name, download |
 | [DevDex](https://github.com/maisachinsharmahu/DevDex) | Finds every project you've ever started and opens it in the right IDE — native macOS and Windows |
 | [Loopin](https://github.com/maisachinsharmahu/Loopin-Showcase) | A privacy-first habit tracker with an RPG twist |
 | [Legease](https://github.com/maisachinsharmahu/legease-showcase) | AI-powered contract analysis, plain-English explanations |
 | [Mojo Docs](https://mojodocs.in) | Browser-based tools that never upload your files anywhere |
 | [Pokedex](https://github.com/maisachinsharmahu/pokedex-showcase) | A Pokedex app built properly, not as a tutorial project |
 | [MojoPlay](https://github.com/maisachinsharmahu/mojoplay-showcase) | A music app with real-time synchronized listening sessions |
+| [DSA Panel](https://github.com/maisachinsharmahu/dsa-panel-macos-showcase) | A Mac app that keeps interview practice, notes and timers in one place |
+| [Daily](https://github.com/maisachinsharmahu/daily-current-affairs-app-showcase) | Current affairs and quizzes for competitive exam preparation |
+| [Foodies](https://github.com/maisachinsharmahu/foodies-showcase) | A recipe app made for cooking with messy hands |
+| [Portfolio](https://github.com/maisachinsharmahu/portfolio-showcase) | The design behind sachinsharma.dev |
 
 More of these, and the story behind each one, are on
 [sachinsharma.dev](https://sachinsharma.dev).
+
+### 7th semester lab work
+
+Every experiment with the theory, the code, its real output and viva questions.
+
+| Lab | Course code |
+| :--- | :--- |
+| [Reinforcement Learning and Deep Learning](https://github.com/maisachinsharmahu/rldl) | ML-409P |
+| [Pattern Recognition and Computer Vision](https://github.com/maisachinsharmahu/prcv) | ML-411P |
+| [Machine Learning](https://github.com/maisachinsharmahu/ml) | CIE-421P |
+| [Data Warehousing and Data Mining](https://github.com/maisachinsharmahu/dwdm) | CIE-425P |
+| [Data Science](https://github.com/maisachinsharmahu/ds) | CIE-405P |
 
 ---
 
